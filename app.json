@@ -1,0 +1,50 @@
+{
+  "expo": {
+    "name": "NutriVision+",
+    "slug": "nutrivision",
+    "version": "1.0.0",
+    "orientation": "portrait",
+    "icon": "./assets/icon.png",
+    "userInterfaceStyle": "dark",
+    "ios": {
+      "supportsTablet": true,
+      "bundleIdentifier": "com.nutrivision.app",
+      "infoPlist": {
+        "NSCameraUsageDescription": "NutriVision+ uses your camera to recognise the dish on your plate.",
+        "NSPhotoLibraryUsageDescription": "Pick a photo of your meal to log it."
+      }
+    },
+    "android": {
+      "adaptiveIcon": {
+        "backgroundColor": "#E6F4FE",
+        "foregroundImage": "./assets/android-icon-foreground.png",
+        "backgroundImage": "./assets/android-icon-background.png",
+        "monochromeImage": "./assets/android-icon-monochrome.png"
+      },
+      "predictiveBackGestureEnabled": false
+    },
+    "web": {
+      "favicon": "./assets/favicon.png"
+    },
+    "backgroundColor": "#16161A",
+    "splash": {
+      "image": "./assets/splash-icon.png",
+      "resizeMode": "contain",
+      "backgroundColor": "#16161A"
+    },
+    "plugins": [
+      [
+        "expo-camera",
+        {
+          "cameraPermission": "NutriVision+ uses your camera to recognise the dish on your plate."
+        }
+      ],
+      [
+        "expo-image-picker",
+        {
+          "photosPermission": "Pick a photo of your meal to log it."
+        }
+      ]
+    ]
+  }
+}
