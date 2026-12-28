@@ -1,5 +1,7 @@
 # NutriVision+
 
+**Try it in your browser: [gauthaminp.github.io/NutriVisionPlus](https://gauthaminp.github.io/NutriVisionPlus/)**
+
 Snap a photo of your plate and get its calories. NutriVision+ is an iPhone app that recognises the dish
 (one of 101 common dishes from the Food-101 dataset) and shows its calories, carbs, protein and fat.
 You pick the right dish from its top 3 guesses, set the servings, and add it to your daily calorie ring.
@@ -100,6 +102,7 @@ Built with Expo (SDK 58) and React Native, written in TypeScript.
 | `src/recognizer.ts` | Photo → top 3 dishes. Swap in a trained EfficientNetB0 endpoint here |
 | `src/foods.ts` | The 101 dishes with nutrition per standard serving |
 | `src/screens/` | Welcome, Onboarding, Today, Scan, FoodSearch, History, Profile |
+| `web-version/` | The browser version, a separate copy. The iPhone app doesn't use it |
 
 No API keys are stored in this code. Each user's key is saved only on their own phone.
 
