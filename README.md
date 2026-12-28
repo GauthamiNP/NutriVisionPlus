@@ -11,6 +11,20 @@ You pick the right dish from its top 3 guesses, set the servings, and add it to 
 
 Your meals are saved only on your own phone. There's no account and no server.
 
+## Demo
+
+<p align="center">
+  <a href="demo/nutrivision-demo.mp4">
+    <img src="demo/nutrivision-demo.gif" width="280" alt="Demo: setting a goal, scanning a pizza, adding a salad by search, and checking the 7-day history" />
+  </a>
+</p>
+<p align="center">
+  <a href="demo/nutrivision-demo.mp4">Watch the full-quality video</a><br />
+  <sub>The scan result and past meals shown are sample data.</sub>
+</p>
+
+## Screenshots
+
 <p align="center">
   <img src="screenshots/today.png" width="200" alt="Today screen with the calorie ring and meals" />
   <img src="screenshots/scan-result.png" width="200" alt="Scan result with the top 3 guesses" />
